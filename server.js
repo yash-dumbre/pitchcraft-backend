@@ -144,4 +144,6 @@ app.get('/api/simulations/analytics', async (req, res) => {
 
 
 
-app.listen(PORT, () => console.log(`🚀 Server running smoothly on port ${PORT}`));
+app.listen(PORT, '0.0.0.0', () => {
+    console.log(`🚀 Server running smoothly on port ${PORT}`);
+});
